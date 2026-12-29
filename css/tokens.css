@@ -1,0 +1,4 @@
+@font-face{font-family:"SG";font-weight:400;font-display:swap;src:url(../assets/fonts/space-grotesk-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"SG";font-weight:500;font-display:swap;src:url(../assets/fonts/space-grotesk-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"SG";font-weight:700;font-display:swap;src:url(../assets/fonts/space-grotesk-latin-700-normal.woff2) format("woff2")}
+:root{color-scheme:dark;--bg:#0b0714;--bg2:#120b24;--card:rgba(255,255,255,.045);--line:rgba(167,139,250,.24);--text:#fff;--muted:#b4abcb;--violet:#a78bfa;--magenta:#d46bf0;--grad:linear-gradient(100deg,#5b45d6,#9b35bd);--err:#ff9cb0;--r:14px;--display:"SG","Arial Narrow",system-ui,sans-serif;--body:var(--display)}

@@ -15,3 +15,8 @@ export interface AiModel {
   logo: string;
   status: 'Actif' | 'Limité';
 }
+
+export interface Provider {
+  id: string;
+  name: string;
+}

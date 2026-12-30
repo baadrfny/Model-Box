@@ -1,0 +1,51 @@
+{
+  "providers": [
+    { "id": "openai", "name": "OpenAI" },
+    { "id": "anthropic", "name": "Anthropic" },
+    { "id": "google", "name": "Google" }
+  ],
+  "models": [
+    {
+      "id": "1",
+      "name": "GPT-4o",
+      "provider": "OpenAI",
+      "categoryLabel": "Multimodal",
+      "tags": ["Chat", "Vision"],
+      "contextTokens": "128K tokens",
+      "inputPriceUsd": 2.5,
+      "outputPriceUsd": 10,
+      "releaseDate": "2024-05-13",
+      "description": "Flagship multimodal model from OpenAI.",
+      "logo": "/assets/logos/openai.svg",
+      "status": "Actif"
+    },
+    {
+      "id": "2",
+      "name": "Claude 3.5 Sonnet",
+      "provider": "Anthropic",
+      "categoryLabel": "Coding",
+      "tags": ["Code", "Reasoning"],
+      "contextTokens": "200K tokens",
+      "inputPriceUsd": 3,
+      "outputPriceUsd": 15,
+      "releaseDate": "2024-06-20",
+      "description": "High-speed reasoning and coding model.",
+      "logo": "/assets/logos/anthropic.svg",
+      "status": "Actif"
+    },
+    {
+      "id": "3",
+      "name": "Gemini 1.5 Pro",
+      "provider": "Google",
+      "categoryLabel": "Long Context",
+      "tags": ["LongContext", "Multimodal"],
+      "contextTokens": "2M tokens",
+      "inputPriceUsd": 1.25,
+      "outputPriceUsd": 5,
+      "releaseDate": "2024-02-15",
+      "description": "Large context window model from Google.",
+      "logo": "/assets/logos/gemini.svg",
+      "status": "Limité"
+    }
+  ]
+}

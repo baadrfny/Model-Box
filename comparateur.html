@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <title>Comparateur · ModelBox</title>
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/templates.css">
+</head>
+
+<body>
+    <header class="nav">
+        <div><a class="brand" href="index.html"><b>◈</b> ModelBox</a>
+            <nav class="tabs" aria-label="Principale"><a href="index.html">Catalogue</a><a href="comparateur.html"
+                    aria-current="page">Comparateur</a><span class="badge">2/3 modèles</span></nav>
+            <a class="btn primary" href="comparateur.html">Comparer (2)</a>
+        </div>
+    </header>
+    <main class="wrap">
+        <h1>Comparateur</h1>
+        <p class="muted">2 modèles sélectionnés sur 3 possibles.</p>
+        <div class="panel scroll" tabindex="0" role="region" aria-label="Tableau comparatif">
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Critère</th>
+                        <th scope="col">GPT-4o</th>
+                        <th scope="col">Claude 3.5 Sonnet</th>
+                        <th scope="col"><a class="btn" href="index.html">+ Ajouter un modèle</a></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <th scope="row">Fournisseur</th>
+                        <td>OpenAI</td>
+                        <td>Anthropic</td>
+                        <td class="muted">—</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Type</th>
+                        <td>Multimodal</td>
+                        <td>Multimodal</td>
+                        <td class="muted">—</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Contexte</th>
+                        <td>128K tokens</td>
+                        <td>200K tokens</td>
+                        <td class="muted">—</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Entrée (USD / 1M)</th>
+                        <td>$2.50</td>
+                        <td>$3.00</td>
+                        <td class="muted">—</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Sortie (USD / 1M)</th>
+                        <td>$10.00</td>
+                        <td>$15.00</td>
+                        <td class="muted">—</td>
+                    </tr>
+                    <tr>
+                        <th scope="row">Statut</th>
+                        <td><span class="badge">Sélectionné</span></td>
+                        <td><span class="badge">Sélectionné</span></td>
+                        <td class="muted">—</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <footer class="muted"><small>Tarifs indicatifs en USD par million de tokens (entrée / sortie). Vérifiez-les
+                auprès de chaque fournisseur.</small></footer>
+    </main>
+</body>
+
+</html>

@@ -1,0 +1,6 @@
+.glass{position:absolute;pointer-events:none;overflow:visible;filter:drop-shadow(0 0 14px #a855f780) drop-shadow(0 12px 18px #0008);animation:drift 8s ease-in-out infinite;will-change:transform}
+.g-cube{width:84px;left:-26px;top:-4px}
+.g-orb{width:52px;left:36%;bottom:4px;z-index:2;animation-duration:10s;animation-delay:-3s}
+.g-prism{width:82px;right:-6px;bottom:-14px;animation-duration:12s;animation-delay:-6s}
+@keyframes drift{0%,100%{transform:translate3d(0,0,0) rotate(-6deg)}50%{transform:translate3d(0,-12px,0) rotate(6deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}

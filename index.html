@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="fr">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="referrer" content="no-referrer">
+    <title>Catalogue · ModelBox</title>
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/animations.css">
+    <link rel="stylesheet" href="css/templates.css">
+</head>
+
+<body>
+    <header class="nav">
+        <div><a class="brand" href="index.html"><b>◈</b> ModelBox</a>
+            <nav class="tabs" aria-label="Principale"><a href="index.html" aria-current="page">Catalogue</a><a
+                    href="comparateur.html">Comparateur</a><span class="badge">2/3 modèles</span></nav>
+            <a class="btn primary" href="comparateur.html">Comparer (2)</a>
+        </div>
+    </header>
+    <main class="wrap">
+        <section class="hero">
+            <div>
+                <h1>Découvrez et comparez <em>les meilleurs modèles d’IA</em></h1>
+                <p class="muted">Le catalogue des modèles d’intelligence artificielle. Comparez contextes et tarifs en
+                    un coup d’œil.</p>
+            </div>
+            <div class="showcase"><svg class="glass g-cube" viewBox="0 0 100 110" aria-hidden="true" focusable="false">
+                    <defs>
+                        <linearGradient id="rim" x2="1" y2="1">
+                            <stop offset="0.0" stop-color="#fff" stop-opacity="0.95" />
+                            <stop offset="0.5" stop-color="#a78bfa" stop-opacity="0.25" />
+                            <stop offset="1.0" stop-color="#f0abfc" stop-opacity="0.8" />
+                        </linearGradient>
+                        <linearGradient id="top" x2="1" y2="1">
+                            <stop offset="0.0" stop-color="#f5d0fe" stop-opacity="0.8" />
+                            <stop offset="1.0" stop-color="#818cf8" stop-opacity="0.35" />
+                        </linearGradient>
+                        <linearGradient id="left" x2="1" y2="1">
+                            <stop offset="0.0" stop-color="#6366f1" stop-opacity="0.65" />
+                            <stop offset="1.0" stop-color="#312e81" stop-opacity="0.25" />
+                        </linearGradient>
+                        <linearGradient id="right" x2="1" y2="1">
+                            <stop offset="0.0" stop-color="#d946ef" stop-opacity="0.55" />
+                            <stop offset="1.0" stop-color="#4c1d95" stop-opacity="0.3" />
+                        </linearGradient>
+                    </defs>
+                    <g stroke="url(#rim)" stroke-width="1.6" stroke-linejoin="round">
+                        <path fill="url(#top)" d="M50 6 92 29 50 53 8 29Z" />
+                        <path fill="url(#left)" d="M8 29 50 53V104L8 80Z" />
+                        <path fill="url(#right)" d="M92 29 50 53V104L92 80Z" />
+                    </g>
+                    <path d="M18 40 40 53V82Z" fill="#fff" opacity=".14" />
+                </svg>
+                <ul class="stats">
+                    <li><strong>9</strong>Modèles Référencés</li>
+                    <li><strong>2/3</strong>Sélectionnés</li>
+                    <li><strong>Tarifs en $ USD</strong>par Million de Tokens</li>
+                </ul><svg class="glass g-orb" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                    <defs>
+                        <radialGradient id="ball" cx=".38" cy=".32" r=".72">
+                            <stop stop-color="#f5d0fe" stop-opacity=".85" />
+                            <stop offset=".4" stop-color="#8b5cf6" stop-opacity=".55" />
+                            <stop offset=".8" stop-color="#2e1065" stop-opacity=".7" />
+                            <stop offset="1" stop-color="#c4b5fd" stop-opacity=".9" />
+                        </radialGradient>
+                    </defs>
+                    <circle cx="50" cy="50" r="47" fill="url(#ball)" />
+                    <ellipse cx="35" cy="27" rx="17" ry="9" transform="rotate(-35 35 27)" fill="#fff" opacity=".65" />
+                    <path d="M24 78Q52 94 79 71" fill="none" stroke="#f0abfc" stroke-width="3" stroke-linecap="round"
+                        opacity=".7" />
+                </svg><svg class="glass g-prism" viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+                    <defs>
+                        <linearGradient id="pa" x2="1" y2="1">
+                            <stop offset="0.0" stop-color="#67e8f9" stop-opacity="0.75" />
+                            <stop offset="1.0" stop-color="#6366f1" stop-opacity="0.35" />
+                        </linearGradient>
+                        <linearGradient id="pb" x2="1" y2="1">
+                            <stop offset="0.0" stop-color="#f0abfc" stop-opacity="0.8" />
+                            <stop offset="1.0" stop-color="#7e22ce" stop-opacity="0.35" />
+                        </linearGradient>
+                    </defs>
+                    <g stroke="url(#rim)" stroke-width="1.6" stroke-linejoin="round">
+                        <path fill="url(#pa)" d="M55 5 6 72 58 95Z" />
+                        <path fill="url(#pb)" d="M55 5 58 95 95 66Z" />
+                    </g>
+                    <path d="M52 18 22 68 40 74Z" fill="#fff" opacity=".18" />
+                </svg>
+            </div>
+        </section>
+        <div class="panel filters" role="search"><input type="search" aria-label="Rechercher un modèle"
+                placeholder="Rechercher un modèle… (ex : GPT-4o, Claude)">
+            <select aria-label="Fournisseur">
+                <option>Tous les fournisseurs</option>
+                <option>OpenAI</option>
+                <option>Anthropic</option>
+                <option>Google</option>
+                <option>Meta</option>
+                <option>Mistral AI</option>
+                <option>Alibaba</option>
+                <option>Microsoft</option>
+                <option>Cohere</option>
+            </select><label class="pill"><input type="radio" name="cat" value="tout" checked>Tout</label><label
+                class="pill"><input type="radio" name="cat" value="texte">Texte</label><label class="pill"><input
+                    type="radio" name="cat" value="multimodal">Multimodal</label><label class="pill"><input type="radio"
+                    name="cat" value="vision">Vision</label><label class="pill"><input type="radio" name="cat"
+                    value="open">Open Source</label>
+        </div>
+        <section id="vide" class="demo panel state">
+            <h2>Aucun modèle trouvé</h2>
+            <p class="muted">Modifiez votre recherche ou retirez un filtre.</p><a class="btn primary"
+                href="#">Réinitialiser les filtres</a> <button class="btn" disabled>Comparer (0)</button>
+        </section>
+        <section id="erreur" class="demo panel state error" role="alert">
+            <h2>API injoignable</h2>
+            <p class="muted">Le catalogue n’a pas pu être chargé. Vérifiez votre connexion puis réessayez.</p><a
+                class="btn primary" href="index.html">Réessayer</a>
+        </section>
+        <div class="catalog grid">
+            <article class="card on" data-t="multimodal vision texte">
+                <div class="head"><span class="logo" aria-hidden="true"><img src="assets/logos/openai.svg" alt="" width="22" height="22"></span>
+                    <div>
+                        <h2>GPT-4o</h2>
+                        <p class="muted">OpenAI</p>
+                    </div>
+                </div>
+                <p><span class="badge">Multimodal</span> <span class="badge">Contexte : 128K tokens</span></p>
+                <p class="muted">Entrée <strong>$2.50</strong> / M, sortie <strong>$10.00</strong> / M</p>
+                <div class="foot"><a href="model-detail.html#gpt-4o" aria-label="Voir le détail de GPT-4o">Voir le
+                        détail ›</a><button class="btn primary" type="button" aria-pressed="true">Sélectionné ✓</button>
+                </div>
+            </article>
+            <article class="card on" data-t="multimodal vision texte">
+                <div class="head"><span class="logo" aria-hidden="true"><img src="assets/logos/anthropic.svg" alt="" width="22" height="22"></span>
+                    <div>
+                        <h2>Claude 3.5 Sonnet</h2>
+                        <p class="muted">Anthropic</p>
+                    </div>
+                </div>
+                <p><span class="badge">Multimodal</span> <span class="badge">Contexte : 200K tokens</span></p>
+                <p class="muted">Entrée <strong>$3.00</strong> / M, sortie <strong>$15.00</strong> / M</p>
+                <div class="foot"><a href="model-detail.html#claude-35-sonnet"
+                        aria-label="Voir le détail de Claude 3.5 Sonnet">Voir le détail ›</a><button class="btn primary"
+                        type="button" aria-pressed="true">Sélectionné ✓</button></div>
+            </article>
+            <article class="card" data-t="multimodal vision texte">
+                <div class="head"><span class="logo" aria-hidden="true"><img src="assets/logos/gemini.svg" alt="" width="22" height="22"></span>
+                    <div>
+                        <h2>Gemini 1.5 Pro</h2>
+                        <p class="muted">Google</p>
+                    </div>
+                </div>
+                <p><span class="badge">Multimodal</span> <span class="badge">Contexte : 2M tokens</span></p>
+                <p class="muted">Entrée <strong>$1.25</strong> / M, sortie <strong>$5.00</strong> / M</p>
+                <div class="foot"><a href="model-detail.html#gemini-15-pro"
+                        aria-label="Voir le détail de Gemini 1.5 Pro">Voir le détail ›</a><button class="btn"
+                        type="button" aria-pressed="false" aria-label="Comparer Gemini 1.5 Pro">+ Comparer</button>
+                </div>
+            </article>
+            <article class="card" data-t="texte open">
+                <div class="head"><span class="logo" aria-hidden="true"><img src="assets/logos/meta.svg" alt="" width="22" height="22"></span>
+                    <div>
+                        <h2>Llama 3.1 70B</h2>
+                        <p class="muted">Meta</p>
+                    </div>
+                </div>
+                <p><span class="badge">Texte & Code</span> <span class="badge">Contexte : 128K tokens</span></p>
+                <p class="muted">Entrée <strong>$0.60</strong> / M, sortie <strong>$0.60</strong> / M</p>
+                <div class="foot"><a href="model-detail.html#llama-31-70b"
+                        aria-label="Voir le détail de Llama 3.1 70B">Voir le détail ›</a><button class="btn"
+                        type="button" aria-pressed="false" aria-label="Comparer Llama 3.1 70B">+ Comparer</button></div>
+            </article>
+            <article class="card" data-t="texte">
+                <div class="head"><span class="logo" aria-hidden="true"><img src="assets/logos/mistral.svg" alt="" width="22" height="22"></span>
+                    <div>
+                        <h2>Mistral Large 2</h2>
+                        <p class="muted">Mistral AI</p>
+                    </div>
+                </div>
+                <p><span class="badge">Texte & Code</span> <span class="badge">Contexte : 128K tokens</span></p>
+                <p class="muted">Entrée <strong>$2.00</strong> / M, sortie <strong>$6.00</strong> / M</p>
+                <div class="foot"><a href="model-detail.html#mistral-large-2"
+                        aria-label="Voir le détail de Mistral Large 2">Voir le détail ›</a><button class="btn"
+                        type="button" aria-pressed="false" aria-label="Comparer Mistral Large 2">+ Comparer</button>
+                </div>
+            </article>
+            <article class="card" data-t="texte open">
+                <div class="head"><span class="logo" aria-hidden="true"><img src="assets/logos/qwen.svg" alt="" width="22" height="22"></span>
+                    <div>
+                        <h2>Qwen 2.5 72B</h2>
+                        <p class="muted">Alibaba</p>
+                    </div>
+                </div>
+                <p><span class="badge">Texte & Code</span> <span class="badge">Contexte : 128K tokens</span></p>
+                <p class="muted">Entrée <strong>$0.40</strong> / M, sortie <strong>$0.40</strong> / M</p>
+                <div class="foot"><a href="model-detail.html#qwen-25-72b"
+                        aria-label="Voir le détail de Qwen 2.5 72B">Voir le détail ›</a><button class="btn"
+                        type="button" aria-pressed="false" aria-label="Comparer Qwen 2.5 72B">+ Comparer</button></div>
+            </article>
+            <article class="card" data-t="texte open">
+                <div class="head"><span class="logo" aria-hidden="true"><img src="assets/logos/microsoft.svg" alt="" width="22" height="22"></span>
+                    <div>
+                        <h2>Phi-3.5 MoE</h2>
+                        <p class="muted">Microsoft</p>
+                    </div>
+                </div>
+                <p><span class="badge">Texte</span> <span class="badge">Contexte : 128K tokens</span></p>
+                <p class="muted">Entrée <strong>$0.60</strong> / M, sortie <strong>$0.60</strong> / M</p>
+                <div class="foot"><a href="model-detail.html#phi-35-moe" aria-label="Voir le détail de Phi-3.5 MoE">Voir
+                        le détail ›</a><button class="btn" type="button" aria-pressed="false"
+                        aria-label="Comparer Phi-3.5 MoE">+ Comparer</button></div>
+            </article>
+            <article class="card" data-t="texte">
+                <div class="head"><span class="logo" aria-hidden="true"><img src="assets/logos/cohere.svg" alt="" width="22" height="22"></span>
+                    <div>
+                        <h2>Command R+</h2>
+                        <p class="muted">Cohere</p>
+                    </div>
+                </div>
+                <p><span class="badge">Texte & RAG</span> <span class="badge">Contexte : 128K tokens</span></p>
+                <p class="muted">Entrée <strong>$2.50</strong> / M, sortie <strong>$10.00</strong> / M</p>
+                <div class="foot"><a href="model-detail.html#command-r-plus"
+                        aria-label="Voir le détail de Command R+">Voir le détail ›</a><button class="btn" type="button"
+                        aria-pressed="false" aria-label="Comparer Command R+">+ Comparer</button></div>
+            </article>
+            <article class="card" data-t="multimodal vision texte">
+                <div class="head"><span class="logo" aria-hidden="true"><img src="assets/logos/openai.svg" alt="" width="22" height="22"></span>
+                    <div>
+                        <h2>GPT-4 Turbo</h2>
+                        <p class="muted">OpenAI</p>
+                    </div>
+                </div>
+                <p><span class="badge">Multimodal</span> <span class="badge">Contexte : 128K tokens</span></p>
+                <p class="muted">Entrée <strong>$10.00</strong> / M, sortie <strong>$30.00</strong> / M</p>
+                <div class="foot"><a href="model-detail.html#gpt-4-turbo"
+                        aria-label="Voir le détail de GPT-4 Turbo">Voir le détail ›</a><button class="btn" type="button"
+                        aria-pressed="false" aria-label="Comparer GPT-4 Turbo">+ Comparer</button></div>
+            </article>
+        </div>
+        <p class="muted">Aperçu des états : <a href="#vide">recherche vide</a>, <a href="#erreur">erreur API</a>, <a
+                href="404.html">page 404</a>, <a href="#">catalogue</a>.</p>
+        <footer class="muted"><small>Tarifs indicatifs en USD par million de tokens (entrée / sortie). Vérifiez-les
+                auprès de chaque fournisseur.</small></footer>
+    </main>
+</body>
+
+</html>
